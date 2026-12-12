@@ -1,41 +1,51 @@
+<!-- profile / abhishek39980 -->
 
 # Abhishek Soni
 
-Computer Engineering student at SVKM's NMIMS, Indore (2027).
-Interested in software development, backend engineering and artificial intelligence.
+`software development / backend / applied AI`
 
-## Experience
+Computer Engineering student at NMIMS, Indore. I enjoy working on the parts of software that happen behind the interface — APIs, databases, application logic and AI systems.
 
-- **Software Developer Intern** — Walkover, Indore | Present
-- **AI Intern** — Pi-labs.ai, Pune | May 2026 – July 2026
+[LinkedIn](https://www.linkedin.com/in/abhishek-soni-043212279/) &nbsp;·&nbsp; [Email](mailto:abhisheksoniofficial07@gmail.com) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/abhishek39980/)
 
-## Tech Stack
+---
 
-**Languages**
+### 01 / work
 
-![Languages](https://skillicons.dev/icons?i=py,java,js,cpp,html,css)
+```text
+NOW     Software Developer Intern
+        Walkover · Indore
 
-**Frameworks & Libraries**
+PAST    AI Intern
+        Pi-labs.ai · Pune
+```
 
-![Frameworks](https://skillicons.dev/icons?i=react,nodejs,express,flask,tailwind,opencv,sklearn)
+### 02 / project directory
 
-**Databases & Tools**
+```text
+projects/
+├── helix/          visual intelligence & OSINT
+├── codeinsight/    JavaScript execution & complexity analysis
+└── vaultmind/      offline financial intelligence
+```
 
-![Tools](https://skillicons.dev/icons?i=postgres,mongodb,sqlite,git,docker,aws,gcp)
+**Helix** — Object detection, visual search and landmark intelligence.  
+`Python` `Flask` `YOLOv8` `React`
 
-## Featured Projects
+**CodeInsight** — A custom AST interpreter that visualises JavaScript execution and estimates algorithmic complexity.  
+`JavaScript` `Acorn` `React`
 
-| Project | Description |
-| --- | --- |
-| **Helix** | AI-powered OSINT and landmark intelligence platform. |
-| **CodeInsight** | JavaScript execution visualizer with an AST interpreter and complexity classifier. |
-| **VaultMind** | Offline AI financial assistant powered by FAISS and RAG. |
+**VaultMind** — An offline assistant for analysing bank statements using local retrieval and vector search.  
+`Python` `FAISS` `SQLite` `RAG`
 
-## GitHub Stats
+### 03 / toolbox
 
-<img src="https://github-readme-stats.vercel.app/api?username=abhishek39980&show_icons=true&theme=transparent&hide_border=true" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek39980&layout=compact&theme=transparent&hide_border=true" width="40%" />
+<img src="https://skillicons.dev/icons?i=py,java,js,cpp,php,react,nodejs,flask,express,mysql,postgres,mongodb,sqlite,redis,docker,git&perline=8" alt="Development tools" />
 
-## Connect
+### 04 / commit history
 
-[LinkedIn](https://www.linkedin.com/in/abhishek-soni-043212279/) · [Email](mailto:abhisheksoniofficial07@gmail.com) · [LeetCode](https://leetcode.com/u/abhishek39980/)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishek39980&bg_color=0d1117&color=8b949e&line=3fb950&point=3fb950&area=true&hide_border=true&hide_title=true" width="100%" alt="GitHub contribution activity" />
+
+---
+
+<sub>Indore, India · Computer Engineering, 2027</sub>
